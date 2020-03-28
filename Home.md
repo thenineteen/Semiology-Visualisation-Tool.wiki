@@ -15,3 +15,4 @@ The [slicer module](https://github.com/fepegar/EpilepsySemiology) then takes the
   ** (merged from separate repo (https://github.com/fepegar/EpilepsySemiology))
 * MegaAnalysis-March2020 branch - original verbose module for development and progress stats 
   ** (thenineteen jupyter backwards compatibility)
+* other branch brief descriptions for developers:
