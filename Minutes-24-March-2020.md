@@ -16,8 +16,7 @@
    - **FP** created repositories on GitHub, we can access the semiology module 
 via https://github.com/fepegar/EpilepsySemiology/
    - Demo of semiology-to-brain atlas on individual data scheduled for the 9th of April
-   - Likely that semiology-to-brain atlas tool will be used for presurgical planning over the next few months, since sEEG won't be performed because of the Covid-19 outbreak 
-
+   - Likely that semiology-to-brain atlas tool will not be used for presurgical planning over the next few months, since sEEG won't be performed because of the Covid-19 outbreak. We could however do some trial cases wit Fahmida
 4. **FP** AI of seizure videos
    - Issue with seizure videos access due to Covid19-related home office (will follow-up with **JD**)
    - Need to liaise with Catherine to label seizures
