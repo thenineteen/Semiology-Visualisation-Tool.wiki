@@ -29,5 +29,5 @@ via https://github.com/fepegar/EpilepsySemiology/
    - Paper comparing TLE v extra TLE: internal review
 
 Next JD minions’ meeting
-**MS Teams, Tuesday 9th April @9:00**
+**MS Teams, Tuesday 9th April @8:30**
 
