@@ -2,7 +2,7 @@
 ## Present: JD, AM, GR, FPG
 
 
-### FPG Mega-Analysis Update:
+### Mega-Analysis Update:
 •	Screened 800 papers
 •	Included 166 papers
 •	2488 patients
