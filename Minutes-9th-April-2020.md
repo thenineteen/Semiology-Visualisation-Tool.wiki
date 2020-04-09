@@ -3,12 +3,12 @@
 
 
 ### Mega-Analysis Update:
-•	Screened 800 papers
-•	Included 166 papers
-•	2488 patients
-•	Lateralising datapoints 967
-•	Localising datapoints >4346
-•	End of May proposed finish time
+* Screened 800 papers
+* Included 166 papers
+* 2488 patients
+* Lateralising datapoints 967
+* Localising datapoints >4346
+* End of May proposed finish time
 
 
 ### Semiology Visualisation Tool (FPG, AM, GR, JD):
@@ -24,10 +24,11 @@
 •	Dominant / nondominant hemisphere doesn’t lateralise e.g. for aphasia or dysphasia
 
 
-**Ali: **May 13th upgrade on blackboard
+**Ali:** May 13th upgrade on blackboard
+
 **Fernando:** Another session to go through issues 14th April 11am (JD and FPG)
 
-Next meeting: 20th April 2pm
+**Next meeting: 20th April 2pm**
 
 
 
