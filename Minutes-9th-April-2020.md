@@ -1,7 +1,7 @@
-9th April JD Team Meeting
-Present: JD, AM, GR, FPG
+# 9th April JD Team Meeting
+## Present: JD, AM, GR, FPG
 
-FPG Mega-Analysis Update:
+### FPG Mega-Analysis Update:
 •	Screened 800 papers
 •	Included 166 papers
 •	2488 patients
@@ -10,7 +10,7 @@ FPG Mega-Analysis Update:
 •	End of May proposed finish time
 
 
-Semiology Visualisation Tool (FPG, AM, GR, JD):
+### Semiology Visualisation Tool (FPG, AM, GR, JD):
 	Remove ictal speech and ictal talk from dysphasia and create new semiology
 	Merge Fo4, AT and Fencing
 	Merge whistling to auditory: Whistling covers auditory phenomena currently, so should be merged.
@@ -23,8 +23,8 @@ Semiology Visualisation Tool (FPG, AM, GR, JD):
 •	Dominant / nondominant hemisphere doesn’t lateralise e.g. for aphasia or dysphasia
 
 
-Ali: May 13th upgrade on blackboard
-Fernando: Another session to go through issues 14th April 11am (JD and FPG)
+**Ali: **May 13th upgrade on blackboard
+**Fernando:** Another session to go through issues 14th April 11am (JD and FPG)
 
 Next meeting: 20th April 2pm
 
