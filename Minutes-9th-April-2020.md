@@ -3,11 +3,11 @@
 
 
 ### Mega-Analysis Update:
-* Screened 800 papers
+* Screened 790 papers, of which 656 full-texts
 * Included 166 papers
-* 2488 patients
-* Lateralising datapoints 967
-* Localising datapoints >4346
+* 2575 patients
+* Lateralising datapoints 1104
+* Localising datapoints 4653
 * End of May proposed finish time
 
 
