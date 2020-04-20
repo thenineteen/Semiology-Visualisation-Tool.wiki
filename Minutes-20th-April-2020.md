@@ -22,4 +22,4 @@ _John Duncan (JD), Fernando Perez Garcia (FP), Ali Alim Marvasti (AM), Gloria Ro
 
 Next JD minions’ meeting: **MS Teams, Thursday 7th May @12:00**
 
-GR 
+_GR_
