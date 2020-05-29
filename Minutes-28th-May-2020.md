@@ -12,7 +12,13 @@ _John Duncan (JD), Fernando Perez Garcia (FPG), Ali Alim Marvasti (AM), Gloria R
 * Further points to re-discuss/refine: list of semiology categories and dictionary, Postcode-GIF mapping, filters (for GT, paper approach, age, early ictal/post-ictal)****.
 4.	**FPG**’s project on AI of seizure videos
 * Proceeding well - liaised with both Mrs Catherine Scott and Dr Diehl
-5.	Papers
-* **AM**’s Paper comparing TLE v extra-TLE submitted to Frontiers Digital Health, now sent out to reviewers.
+5. Follow-up on Chalfont Data Archaeology 
+* Search of the old data Jon Steel got from the archive looking for files featuring the name, patient UCLH Hosp no;
+* Plan to boosting the numbers of cases 2001-2010, in who we have seizure semiology data, had resection, with both pre and post-op MRI;
+* Summary table of patient ID, operation date, type and whether we are missing pre and/or post op MRI.
+
+6.	Papers
+* **AM**’s paper comparing TLE v extra-TLE submitted to Frontiers Digital Health, now sent out to reviewers.
+* **FPG**'s forthcoming paper submission on deep learning Python library "TorchIO" https://arxiv.org/abs/2003.04696 
 
 Next JD minions’ meeting: **MS Teams, Thursday 18th June @12:00** 
