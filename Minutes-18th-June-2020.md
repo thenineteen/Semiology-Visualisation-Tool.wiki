@@ -4,7 +4,8 @@ _John Duncan (JD), Fernando Perez Garcia (FPG), Ali Alim Marvasti (AM), Gloria R
 1.	**AM** & **GR**’s Semiology Mega-Analysis:
 * Data collection counts today 1107 papers screened, 278 papers included in the analysis, for a total of 4450 patients collected, 2367 lateralising data points, 10913 localising data points (7597 temporal, 1865 frontal, 588 parietal, 488 occipital, 351 cingulate, 857 insula, 209 hypothalamus, 10 cerebellum);
 *  **GR** completed screening, including non-English papers (4 included out of 44 screened: 1 French, 1 Spanish, 2 German);
-*  **AM** finishing his last set of papers.
+*  **AM** finishing his last set of papers;
+* Next step: move on towards the write-up of the AES 2020 abstracts and of the article. 
 2.	**AM**, **FPG**, **GR**’s Semiology-to-Anatomy Translator (visualisation tool):
 * Simulation of semiology visualisation by using patient-level data from review: tested single semiology, combination of simultaneous early onset semiologies, different ground-truthed data (post-op seizure freedom, multimodal concordance, invasive EEG);
 * Prepare Demo for the next EpiNav meeting on the 2nd July.
