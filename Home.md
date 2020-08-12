@@ -17,4 +17,10 @@ The slicer module then takes the output of this module (in the format of gif par
   ** (merged from separate repo (https://github.com/fepegar/EpilepsySemiology))
 * MegaAnalysis-March2020 branch - original verbose module for development and progress stats 
   ** (thenineteen jupyter backwards compatibility)
-* other branch brief descriptions for developers:
+
+## Timeline
+* Dec 2018 project conception
+* Jan 2019 - Aug 2020 Data collection
+* Aug 2019 first working module using jupyter notebook 
+* March/April 2020 first integrated SVT software with 3D slicer
+* Aug 2020 complete database integrated
