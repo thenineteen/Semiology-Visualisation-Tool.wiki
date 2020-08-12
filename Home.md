@@ -18,7 +18,7 @@ The slicer module then takes the output of this module (in the format of gif par
 * MegaAnalysis-March2020 branch - original verbose module for development and progress stats 
   ** (thenineteen jupyter backwards compatibility)
 
-## Timeline
+## History Timeline
 * Dec 2018 project conception
 * Jan 2019 - Aug 2020 Data collection
 * Aug 2019 first working module using jupyter notebook 
