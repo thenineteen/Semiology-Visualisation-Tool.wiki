@@ -4,9 +4,11 @@ Welcome to the Semiology-Visualisation-Tool wiki!
 * Don't forget to pull before making changes.
 
 
-This module pre-processes the Mega_Analysis spreadsheet which has extracted thousands of patient-level semiology localisation information from published literature. In brief, it cleans the DataFrame, pivots occurences of semiology, allowing for semiology_dictionary ontology replacement regex searches, maps the documented localisations to gif parcellations and can scale these mappings using different scalers/transformers. data can be filtered based on the ground-truth used to label the localisation and lateralisation, Concordance, stereo-EEG/electrical stimulation and Epilepsy-Topology.
+This software preprocesses the Semio2Brain Database spreadsheet which has extracted thousands of patient-level seizure semiology localisation and lateralistion information from published literature, and converts them to a visualisation of the brain regions involved in surgery (epileptogenic zone), sEEG (seizure onset zone) or multimodal concordance (irritative, functional deficit and seizure onset zones). 
 
-The [slicer module](https://github.com/fepegar/EpilepsySemiology) then takes the output of this module (in the format of gif parcellations and patient numbers/intensities) to allow a 3D visualisation of semiology to complete the Semiology Visualisation Tool. This was later merged into this repository. 
+In brief, it cleans the DataFrame, pivots occurrences of semiology, allowing for semiology_dictionary taxonomy replacement regex searches (SemioDict YAML), maps the documented localisations to gif parcellations and can scale these mappings using different scalers/transformers. Data can be filtered based on the ground-truth used to label the localisation and lateralisation, Concordance, stereo-EEG/electrical stimulation and Epilepsy-Topology.
+
+The slicer module then takes the output of this module (in the format of gif parcellations and patient numbers/intensities) to allow a 3D visualisation of semiology to complete the Semiology Visualisation Tool. 
 
 
 
