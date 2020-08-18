@@ -2,7 +2,7 @@
 ### Tuesday 18 August 2020 @11am, MS Teams
 _John Duncan (JD), Fernando Perez Garcia (FPG), Ali Alim Marvasti (AM), Gloria Romagnoli (GR)_
 1.	**AM** & **GR**’s Semiology Mega-Analysis:
-* Scheduled semiology meeting with **BD** & **FC** on the 8th September 13:30, to have inputs on semiology list, including max 40 categories
+* Scheduled semiology meeting with Beate Diehl (**BD**) & Fahmida Chowdhury (**FC**) on the 8th September 13:30, to have inputs on semiology list, including max 40 categories
 * Once agreed semiologies, make consistent the database for semio categories and age tags (specifying > or < 7yo)
 * **JD** edited and commented on **GR**’s draft of rationale and PRISMA criteria for future manuscript on the mega-analysis/ SemioBrain Atlas
 
