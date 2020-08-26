@@ -11,7 +11,7 @@ In brief, it cleans the DataFrame, pivots occurrences of semiology, allowing for
 The slicer module then takes the output of this module (in the format of gif parcellations and patient numbers/intensities) to allow a 3D visualisation of semiology to complete the Semiology Visualisation Tool. 
 
 ## Semiology Descriptions v 1.0.1
-![v 1.0.1 Semiology Dictionary categories (SemioDict) and semantic synonyms](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/images/Semiology Descriptions v101.jpg)
+![](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/images/Semiology Descriptions v101.jpg)
 
 ## Branches
 * Master branch - to be used with slicer module for 3D visualisation
