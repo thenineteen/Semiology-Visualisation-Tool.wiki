@@ -1,0 +1,1 @@
+![3D Slicer module screenshot](images/Semiology Descriptions.jpg)
