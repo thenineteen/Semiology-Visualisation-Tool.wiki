@@ -18,7 +18,8 @@ The slicer module then takes the output of this module (in the format of gif par
 ## Branches
 * Master branch - to be used with slicer module for 3D visualisation
   ** (merged from separate repo (https://github.com/fepegar/EpilepsySemiology))
-* MegaAnalysis-March2020 branch - original verbose module for development and progress stats 
+* Profiling branch - #208 - see the GitHub branch original pull request for details on how to profile
+* MegaAnalysis-March2020 branch - original verbose module for development and progress stats prior to integration with 3D Slicer with GUI
   ** (thenineteen jupyter backwards compatibility)
 
 ## History Timeline
