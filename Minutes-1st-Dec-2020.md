@@ -9,7 +9,7 @@ _John Duncan (JD), Fernando Perez Garcia (FP), Ali Alim Marvasti (AM), Gloria Ro
 * **JD** and **AM** commented and agreed on structuring the list by grouping per categories, instead of alphabetically
 * Discussed the idea of the Semio2Brain Atlas, consisting of a number of semiology anatomical charts
 * **AM** discussed aspects of a possible multicentre retrospective validation
-* **FP** set up for online use of 3D Slicer via Jupyter notebooks in Python. Link: https://hub.gke2.mybinder.org/user/fepegar-slicernotebooks-kj97o748/notebooks/SVT-web.ipynb
+* **FP** set up for [online use of 3D Slicer via Jupyter notebooks in Python](https://mybinder.org/v2/gh/fepegar/SlicerNotebooks/HEAD?filepath=SVT-web.ipynb).
 * **FP** confirmed the possibility to display native images within 3D Slicer, as suggested by Aileen
 
 2.	Presentations and Papers:
@@ -21,7 +21,7 @@ _John Duncan (JD), Fernando Perez Garcia (FP), Ali Alim Marvasti (AM), Gloria Ro
 * **AM**’s paper under review of The Lancet Digital Health
 * Future papers to draft:
 > 1) Review - possible target journal _Epilepsia_
-> 2) Semiology Visualsation Tool - target journals _Neuroimaging Clinical_, _Computer in Biology and Medicine_
+> 2) Semiology Visualsation Tool - target journals _Neuroimaging Clinical_, [_Computer Methods and Programs in Biomedicine_](https://www.journals.elsevier.com/computer-methods-and-programs-in-biomedicine)
 > 3) Retrospective validation 
 > 4) Atlas
 
