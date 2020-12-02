@@ -15,9 +15,9 @@ _John Duncan (JD), Fernando Perez Garcia (FP), Ali Alim Marvasti (AM), Gloria Ro
 2.	Presentations and Papers:
 * **FP** won a prize for best presentation at the 2020 ILAE British Conference on the 19th November - the team congratulated him for this success!!
 * Forthcoming presentations at the AES2020 Conference:
-> 1) **FP** will present poster #250 track 3. Neurophysiology / 3A. Video EEG Epilepsy-Monitoring, on Sunday the 6th December at 12-1:30pm
-> 2) **AM** will present poster #1014 track 9. Surgery / 9C. All Ages, on Monday the 7th December at 1:30-3pm
-> 3) **GR** will present poster #893 track 3. Neurophysiology / 3A. Video EEG Epilepsy-Monitoring, on Monday the 7th December at 1:30-3pm 
+> 1) **FP** will present poster #250 track 3. Neurophysiology / 3A. Video EEG Epilepsy-Monitoring, on Sunday the 6th December at 12-1:30pm EST
+> 2) **AM** will present poster #1014 track 9. Surgery / 9C. All Ages, on Monday the 7th December at 1:30-3pm EST
+> 3) **GR** will present poster #893 track 3. Neurophysiology / 3A. Video EEG Epilepsy-Monitoring, on Monday the 7th December at 1:30-3pm EST
 * **AM**’s paper under review of The Lancet Digital Health
 * Future papers to draft:
 > 1) Review - possible target journal _Epilepsia_
