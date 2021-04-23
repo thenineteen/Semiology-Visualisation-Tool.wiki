@@ -56,7 +56,7 @@ The data are also tagged to allow Bayesian filtering of patient semiologies from
 * If new data is to be added, must include paediatric under 7 label, and if postictal, must be typed "postictal" and not in any other format.
 
 ### 2. Resources: Semiology_Dictionary Taxonomy Replacement (SemioDict) - v 1.8.1
-## Semiology Descriptions
+### Semiology Descriptions
 [The spreadsheet of semiology descriptions, shown below, can be downloaded from here](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/resources/Semiology%20Descriptions%20v101.xlsx) 
 ![](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/images/Semiology%20Descriptions%20v101.jpg)
 
