@@ -55,8 +55,9 @@ The data are also tagged to allow Bayesian filtering of patient semiologies from
 * Cortical Electrical Stimulation (CES/ES): when the paper describes the semiology elicited by electrical brain stimulation, in the context of pre-/ intra-surgical functional mapping.
 * If new data is to be added, must include paediatric under 7 label, and if postictal, must be typed "postictal" and not in any other format.
 
-### 2. Resources: Semiology_Dictionary Taxonomy Replacement (SemioDict) - v 1.8.1
-### Semiology Descriptions
+### 2. Resources: Semiology Dictionary Taxonomy Replacement (SemioDcit) and Descriptions
+SemioDict - v 1.8.1
+
 [The spreadsheet of semiology descriptions, shown below, can be downloaded from here](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/resources/Semiology%20Descriptions%20v101.xlsx) 
 ![](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/images/Semiology%20Descriptions%20v101.jpg)
 
