@@ -34,6 +34,9 @@ The slicer module then takes the output of this module (in the format of gif par
 
 # Introducing the Modules of SVT
 
+![](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/images/SVT%20call%20tree%20overview%20q_l.png)
+
+
 ## slicer module
 We integrated our **Semio2Brain database**, **taxonomy**, brain region **mappings** to gif MNI space parcellations, **ground truths** and **Bayesian filters** (for exclusion of patients from studies that preselected patients based on prior knowledge of the region of seizure onset, to mitigate the publication bias that favours temporal lobe epilepsy) in a Python module for the 3D Slicer program, to create a novel user-friendly and open-source **Semiology Visualisation Tool (SVT)** in the form of a GUI. This allows 3D-brain visualisations of semiologies and their simultaneous combinations. Instead of idenitifying symptomatogenic zones, we therefore visualise the most likely original sources of the seizures from initial or most prominent semiology.
 
