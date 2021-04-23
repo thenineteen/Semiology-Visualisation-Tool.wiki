@@ -1,20 +1,20 @@
-Welcome to the Semiology-Visualisation-Tool wiki!
+# Welcome to the Semiology-Visualisation-Tool wiki!
 
 * read the README
 * Don't forget to pull before making changes.
 
 
-This software preprocesses the Semio2Brain Database spreadsheet which has extracted thousands of patient-level seizure semiology localisation and lateralistion information from published literature, and converts them to a visualisation of the brain regions involved in surgery (epileptogenic zone), sEEG (seizure onset zone) or multimodal concordance (irritative, functional deficit and seizure onset zones). 
+This software preprocesses the Semio2Brain Database spreadsheet which has extracted thousands of patient-level seizure semiology localisation and lateralistion information from published literature, and converts them to a visualisation of the seizure foci using either brain regions resected by surgery (epileptogenic zone), sEEG (seizure onset zone) or multimodal concordance (irritative, functional deficit and seizure onset zones). 
+
+
+
+# Introducing the Modules of SVT
+
 
 In brief, it cleans the DataFrame, pivots occurrences of semiology, allowing for semiology_dictionary taxonomy replacement regex searches (SemioDict YAML), maps the documented localisations to gif parcellations and can scale these mappings using different scalers/transformers. Data can be filtered based on the ground-truth used to label the localisation and lateralisation, Concordance, stereo-EEG/electrical stimulation and Epilepsy-Topology.
 
 The slicer module then takes the output of this module (in the format of gif parcellations and patient numbers/intensities) to allow a 3D visualisation of semiology to complete the Semiology Visualisation Tool. 
 
-
-
-
-
-# Introducing the Modules of SVT
 [high res image](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/images/SVT%20call%20tree%20overview%20q_l.png) 
 ![](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/images/SVT%20call%20tree%20overview%20q_l.png)
 
