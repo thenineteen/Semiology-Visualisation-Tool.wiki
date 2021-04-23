@@ -37,7 +37,7 @@ Data can be filtered based on ground truths, Bayesian priors, and other criteria
 Over 13 thousand localising and lateralising datapoints from 4,643 patients' across 309 included original journal papers
 
 Below: Sankey Diagram overview of Semio2Brain Database, Filters, SemioDict, and broad localisation mapppings. SVT uses finer GIF localisation parcellations. 
-![Sankey Marvasti Modarres Diagram](images/Sankey/Beautified%206%20layer%20colour%20coded%20lumped%20semiology%20and%20TL%20subregions.png)
+![Sankey Marvasti Modarres Diagram](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/images/Sankey/Beautified%206%20layer%20colour%20coded%20lumped%20semiology%20and%20TL%20subregions.png)
 
 We curated the largest patient-level database of 4643 unique patients' semiologies from 309 studies, yielding over 13 thousand lateralising and localising datapoints for initial or most prominently reported seizure semiologies. These patient-level seizure-semiology data-points (where 1 point corresponds to 1 patient, presenting with a particular seizure semiology) were extracted from selected peer-reviewed journal publications, if at least one of the following **ground-truth** criteria regarding the certainty of lateralisation and/or localisation was satisfied:
 
