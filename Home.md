@@ -90,5 +90,5 @@ possibilities (contra- or ipsi- lateral, dominant or non-dominant hemisphere and
 * Aug 2019 first working module using jupyter notebook (AM)
 * March/April 2020 first integrated SVT software with 3D slicer (AM, FPG)
 * Aug 2020 complete database integrated
-* 2021 Bayesian inference (AM)
+* 2021 Bayesian inference and Inverse Variance Weighted Means (AM)
 
