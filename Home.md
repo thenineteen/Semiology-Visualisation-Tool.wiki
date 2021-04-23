@@ -16,11 +16,11 @@ The slicer module then takes the output of this module (in the format of gif par
 ![](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/images/Semiology%20Descriptions%20v101.jpg)
 
 ## Branches
-* Master branch - to be used with slicer module for 3D visualisation
-  ** (merged from separate repo (https://github.com/fepegar/EpilepsySemiology))
+* Master branch - for download and use with 3D-Slicer for 3D-visualisations
 * Profiling branch - #208 - see the GitHub branch original pull request for details on how to profile
 * MegaAnalysis-March2020 branch - original verbose module for development and progress stats prior to integration with 3D Slicer with GUI
-  ** (thenineteen jupyter backwards compatibility)
+  ** (thenineteen jupyter notebook backwards compatibility)
+* 
 
 ## History Timeline
 * Dec 2018 project conception
