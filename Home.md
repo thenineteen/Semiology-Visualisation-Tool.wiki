@@ -80,7 +80,11 @@ possibilities (contra- or ipsi- lateral, dominant or non-dominant hemisphere and
   ** (thenineteen jupyter notebook backwards compatibility)
 * Mappings-calibration-starting-at-v-1.1.0 - for manual visual calibration of mapping descriptions of brain regions to GIF parcellations
 
-## History Timeline
+
+
+
+
+## Historical Timeline
 * Dec 2018 project conception (JD, AM, GR)
 * Jan 2019 - Aug 2020 Data collection (GR, AM)
 * Aug 2019 first working module using jupyter notebook (AM)
