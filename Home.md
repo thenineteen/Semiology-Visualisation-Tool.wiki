@@ -20,11 +20,12 @@ The slicer module then takes the output of this module (in the format of gif par
 * Profiling branch - #208 - see the GitHub branch original pull request for details on how to profile
 * MegaAnalysis-March2020 branch - original verbose module for development and progress stats prior to integration with 3D Slicer with GUI
   ** (thenineteen jupyter notebook backwards compatibility)
-* 
+* Mappings-calibration-starting-at-v-1.1.0 - for manual visual calibration of mapping descriptions of brain regions to GIF parcellations
 
 ## History Timeline
-* Dec 2018 project conception
-* Jan 2019 - Aug 2020 Data collection
-* Aug 2019 first working module using jupyter notebook 
-* March/April 2020 first integrated SVT software with 3D slicer
+* Dec 2018 project conception (JD, AM, GR)
+* Jan 2019 - Aug 2020 Data collection (GR, AM)
+* Aug 2019 first working module using jupyter notebook (AM)
+* March/April 2020 first integrated SVT software with 3D slicer (AM, FPG)
 * Aug 2020 complete database integrated
+* 2021 Bayesian inference (AM)
