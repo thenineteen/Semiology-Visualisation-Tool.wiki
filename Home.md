@@ -12,21 +12,6 @@ The slicer module then takes the output of this module (in the format of gif par
 
 
 
-## Branches
-* Master branch - for download and use with 3D-Slicer for 3D-visualisations
-* Profiling branch - #208 - see the GitHub branch original pull request for details on how to profile
-* MegaAnalysis-March2020 branch - original verbose module for development and progress stats prior to integration with 3D Slicer with GUI
-  ** (thenineteen jupyter notebook backwards compatibility)
-* Mappings-calibration-starting-at-v-1.1.0 - for manual visual calibration of mapping descriptions of brain regions to GIF parcellations
-
-## History Timeline
-* Dec 2018 project conception (JD, AM, GR)
-* Jan 2019 - Aug 2020 Data collection (GR, AM)
-* Aug 2019 first working module using jupyter notebook (AM)
-* March/April 2020 first integrated SVT software with 3D slicer (AM, FPG)
-* Aug 2020 complete database integrated
-* 2021 Bayesian inference (AM)
-
 
 
 # Introducing the Modules of SVT
@@ -86,4 +71,19 @@ The data are also tagged to allow Bayesian filtering of patient semiologies from
 until 5th Aug - v 1.0.8 (55 localisation labels)
 To query this database, we developed a taxonomy of 55 semiological terms (+ 1 "no semiology" for cortical stimulation studies), mapped reported categorical brain regions to 103 localising cerebral atlas labels and 5 lateralising
 possibilities (contra- or ipsi- lateral, dominant or non-dominant hemisphere and bilateral).
+
+## Branches
+* Master branch - for download and use with 3D-Slicer for 3D-visualisations
+* Profiling branch - #208 - see the GitHub branch original pull request for details on how to profile
+* MegaAnalysis-March2020 branch - original verbose module for development and progress stats prior to integration with 3D Slicer with GUI
+  ** (thenineteen jupyter notebook backwards compatibility)
+* Mappings-calibration-starting-at-v-1.1.0 - for manual visual calibration of mapping descriptions of brain regions to GIF parcellations
+
+## History Timeline
+* Dec 2018 project conception (JD, AM, GR)
+* Jan 2019 - Aug 2020 Data collection (GR, AM)
+* Aug 2019 first working module using jupyter notebook (AM)
+* March/April 2020 first integrated SVT software with 3D slicer (AM, FPG)
+* Aug 2020 complete database integrated
+* 2021 Bayesian inference (AM)
 
