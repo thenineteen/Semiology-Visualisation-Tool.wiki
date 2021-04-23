@@ -34,16 +34,16 @@ The mega_analysis module cleans the DataFrame of data, pivots occurences of semi
 Data can be filtered based on ground truths, Bayesian priors, and other criteria as outlined below.
 
 ### 1. Resources: Semio2Brain Database  v 1.2.3 309 studies
-v1.2.3 3rd March 2021: remove trailing sums from database
-(19th Aug 2020, 310 studies)
-v 1.0.0 (early Aug 2020)
-100% of the Data: 4,649 patients' data from 312 included original journal papers
-#### Until the 5th Aug 2020 the Beta version was used, named syst_review_single_table - 47% (146/312 included studies integrated)
-We curated the largest patient-level database of 4649 unique patients' semiologies from 312 studies, yielding over ten thousand lateralising and localising datapoints for initial or most prominently reported seizure semiologies. These patient-level seizure-semiology data-points (where 1 point corresponds to 1 patient, presenting with a particular seizure semiology) were extracted from selected peer-reviewed journal publications, if at least one of the following ground-truth criteria regarding the certainty of lateralisation and/or localisation was satisfied:
+Over 13 thousand localising and lateralising datapoints from 4,643 patients' across 309 included original journal papers
 
-* Post-operative seizure freedom (ILAE 1,2 = Engel Ia,Ib; but also Engel I if not otherwise specified), confirmed at a minimum follow-up of 12 months;
-* Invasive EEG recording and/ or electrical stimulation, mapping seizure semiology;
-* Multi-modal concordance between brain imaging & neurophysiology (e.g. PET, SPECT, MEG, EEG, fMRI) in pointing towards a highly probable epileptogenic zone.
+Below: Sankey Diagram overview of Semio2Brain Database, Filters, SemioDict, and broad localisation mapppings. SVT uses finer GIF localisation parcellations. 
+![Sankey Marvasti Modarres Diagram](images/Sankey/Beautified%206%20layer%20colour%20coded%20lumped%20semiology%20and%20TL%20subregions.png)
+
+We curated the largest patient-level database of 4643 unique patients' semiologies from 309 studies, yielding over 13 thousand lateralising and localising datapoints for initial or most prominently reported seizure semiologies. These patient-level seizure-semiology data-points (where 1 point corresponds to 1 patient, presenting with a particular seizure semiology) were extracted from selected peer-reviewed journal publications, if at least one of the following **ground-truth** criteria regarding the certainty of lateralisation and/or localisation was satisfied:
+
+* **Post-operative seizure freedom** (ILAE 1,2 = Engel Ia,Ib; but also Engel I if not otherwise specified), confirmed at a minimum follow-up of 12 months;
+* **Invasive EEG recording** and/ or electrical stimulation, mapping seizure semiology;
+* **Multimodal concordance** between brain imaging & neurophysiology (e.g. PET, SPECT, MEG, EEG, fMRI) in pointing towards a highly probable epileptogenic zone.
 
 The data are also tagged to allow Bayesian filtering of patient semiologies from studies which preselected patients with known brain seziure-region zones (whether this be epileptogenic zones or seizure onset zones) in order to allow mitigation of publications bias which favours temporal lobe epilepsy (e.g. of invasive EEG electrode targets) to allow filtering out specific paper/patient-level priors:
 
