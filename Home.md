@@ -33,7 +33,7 @@ The mega_analysis module cleans the DataFrame of data, pivots occurences of semi
 
 Data can be filtered based on ground truths, Bayesian priors, and other criteria as outlined below.
 
-### 1. Resources: Semio2Brain Database  v 1.2.3 309 studies
+### 1. Resources: Semio2Brain Database  v 1.2.3 (309 studies)
 Over 13 thousand localising and lateralising datapoints from 4,643 patients' across 309 included original journal papers
 
 Below: Sankey Diagram overview of Semio2Brain Database, Filters, SemioDict, and broad localisation mapppings. SVT uses finer GIF localisation parcellations. 
