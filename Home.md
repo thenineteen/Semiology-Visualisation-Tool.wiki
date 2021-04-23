@@ -33,7 +33,7 @@ The slicer module then takes the output of this module (in the format of gif par
 
 
 # Introducing the Modules of SVT
-
+[high res image](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/images/SVT%20call%20tree%20overview%20q_l.png) 
 ![](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/images/SVT%20call%20tree%20overview%20q_l.png)
 
 
