@@ -10,10 +10,7 @@ In brief, it cleans the DataFrame, pivots occurrences of semiology, allowing for
 
 The slicer module then takes the output of this module (in the format of gif parcellations and patient numbers/intensities) to allow a 3D visualisation of semiology to complete the Semiology Visualisation Tool. 
 
-## Semiology Descriptions v 1.0.1
 
-[The spreadsheet of semiology descriptions, shown below, can be downloaded from here](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/resources/Semiology%20Descriptions%20v101.xlsx) 
-![](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/images/Semiology%20Descriptions%20v101.jpg)
 
 ## Branches
 * Master branch - for download and use with 3D-Slicer for 3D-visualisations
@@ -47,6 +44,10 @@ Further details on the above can be found in the description of the (backend) me
 
 ## mega_analysis (backend) module
 
+The mega_analysis module cleans the DataFrame of data, pivots occurences of semiology, allowing for semiology_dictionary taxonomy replacement regex searches, maps the documented localisations to gif parcellations and can scale these mappings using different scalers/transformers.
+
+Data can be filtered based on ground truths, Bayesian priors, and other criteria as outlined below.
+
 ### 1. Resources: Semio2Brain Database  v 1.2.3 309 studies
 v1.2.3 3rd March 2021: remove trailing sums from database
 (19th Aug 2020, 310 studies)
@@ -70,19 +71,19 @@ The data are also tagged to allow Bayesian filtering of patient semiologies from
 * If new data is to be added, must include paediatric under 7 label, and if postictal, must be typed "postictal" and not in any other format.
 
 ### 2. Resources: Semiology_Dictionary Taxonomy Replacement (SemioDict) - v 1.8.1
-[See our Wiki page for more details on the semiology categories and their semantic synonyms.](https://github.com/thenineteen/Semiology-Visualisation-Tool/wiki)
+## Semiology Descriptions
+[The spreadsheet of semiology descriptions, shown below, can be downloaded from here](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/resources/Semiology%20Descriptions%20v101.xlsx) 
+![](https://github.com/thenineteen/Semiology-Visualisation-Tool/blob/master/images/Semiology%20Descriptions%20v101.jpg)
 
 * 3rd March 2021: merged ictal speech and dysphasia
 * 21st Jan 2021 v1.1.1 --> v1.2.1 --> v1.7.1: 36 semiologies, 7 postictals, 1 no semiology on stimulation to mirror Sankey diagram and SVT version
 * Aug 2020:v 1.0.1 56+1 semiology categories
 * v 1.0.0, 55+1 semiologies
 * Up to May 2020: v 0.9.1 (47 semiologies)
+* 2021 1.8.1: 35 ictal semiological categories, 7 postictal categories, 1 "no semiology on cortical stimulation" 
 
 ### 3. Resources: lateralisation and localisation mappings - v 1.1.9 (Aug 2020, 103 localisation labels, Calibrations for minor versions)
 until 5th Aug - v 1.0.8 (55 localisation labels)
 To query this database, we developed a taxonomy of 55 semiological terms (+ 1 "no semiology" for cortical stimulation studies), mapped reported categorical brain regions to 103 localising cerebral atlas labels and 5 lateralising
 possibilities (contra- or ipsi- lateral, dominant or non-dominant hemisphere and bilateral).
 
-The mega_analysis module cleans the DataFrame of data, pivots occurences of semiology, allowing for semiology_dictionary taxonomy replacement regex searches, maps the documented localisations to gif parcellations and can scale these mappings using different scalers/transformers.
-
-Data can be filtered based on the above ground truths, Bayesian priors and other exclusions.
